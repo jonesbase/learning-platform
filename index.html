@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bell Realty Partners — Real Estate Investment, Dallas–Fort Worth</title>
+<meta name="description" content="Les Bell buys, renovates, and holds residential property across Dallas–Fort Worth. Fair cash offers for sellers, disciplined equity partnerships for investors." />
+<style>
+
+  :root {
+    --bg: #E7E3D8;
+    --bg-panel: #DBD6C7;
+    --text: #14213D;
+    --text-muted: #565F70;
+    --accent: #A96E22;
+    --accent-strong: #8A5A1B;
+    --line: rgba(20, 33, 61, 0.22);
+    --hero-bg: #12192B;
+    --hero-bg-2: #0B111E;
+    --hero-text: #EDE9DE;
+    --hero-muted: #A6AFC2;
+    --card-bg: #F1EEE4;
+    --shadow-line: rgba(20, 33, 61, 0.14);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #11141C;
+      --bg-panel: #171B26;
+      --text: #E7E3D8;
+      --text-muted: #939CB0;
+      --accent: #D79A3D;
+      --accent-strong: #E7AE55;
+      --line: rgba(231, 227, 216, 0.16);
+      --hero-bg: #0A0E17;
+      --hero-bg-2: #050810;
+      --hero-text: #EDE9DE;
+      --hero-muted: #8A93A8;
+      --card-bg: #191D29;
+      --shadow-line: rgba(0, 0, 0, 0.3);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #11141C;
+    --bg-panel: #171B26;
+    --text: #E7E3D8;
+    --text-muted: #939CB0;
+    --accent: #D79A3D;
+    --accent-strong: #E7AE55;
+    --line: rgba(231, 227, 216, 0.16);
+    --hero-bg: #0A0E17;
+    --hero-bg-2: #050810;
+    --hero-text: #EDE9DE;
+    --hero-muted: #8A93A8;
+    --card-bg: #191D29;
+    --shadow-line: rgba(0, 0, 0, 0.3);
+  }
+
+  :root[data-theme="light"] {
+    --bg: #E7E3D8;
+    --bg-panel: #DBD6C7;
+    --text: #14213D;
+    --text-muted: #565F70;
+    --accent: #A96E22;
+    --accent-strong: #8A5A1B;
+    --line: rgba(20, 33, 61, 0.22);
+    --hero-bg: #12192B;
+    --hero-bg-2: #0B111E;
+    --hero-text: #EDE9DE;
+    --hero-muted: #A6AFC2;
+    --card-bg: #F1EEE4;
+    --shadow-line: rgba(20, 33, 61, 0.14);
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation: none !important; transition: none !important; }
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Optima", "Candara", "Segoe UI", "Century Gothic", sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: Iowan Old Style, "Palatino Linotype", Palatino, Georgia, serif;
+    font-weight: 600;
+    text-wrap: balance;
+    margin: 0;
+    color: inherit;
+  }
+
+  a { color: inherit; }
+
+  .figures {
+    font-family: Consolas, "SF Mono", "Courier New", monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .eyebrow {
+    font-family: Consolas, "SF Mono", "Courier New", monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.72rem;
+    font-weight: 600;
+  }
+
+  .wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  /* ---------- Header ---------- */
+
+  header {
+    background: var(--hero-bg);
+    border-bottom: 1px solid rgba(231, 227, 216, 0.12);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 32px;
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    color: var(--hero-text);
+  }
+
+  .brand-mark {
+    font-family: Iowan Old Style, "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.28rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+
+  .brand-sub {
+    font-family: Consolas, "SF Mono", monospace;
+    font-size: 0.66rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--hero-muted);
+  }
+
+  nav.links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  nav.links a {
+    text-decoration: none;
+    color: var(--hero-muted);
+    font-size: 0.9rem;
+    letter-spacing: 0.01em;
+    transition: color 0.15s ease;
+  }
+
+  nav.links a:hover { color: var(--hero-text); }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 2px;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: #17130A;
+  }
+  .btn-primary:hover { background: var(--accent-strong); }
+
+  .btn-ghost {
+    background: transparent;
+    border-color: rgba(231, 227, 216, 0.35);
+    color: var(--hero-text);
+  }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+  .btn-outline {
+    background: transparent;
+    border-color: var(--line);
+    color: var(--text);
+  }
+  .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ---------- Hero ---------- */
+
+  .hero {
+    position: relative;
+    background:
+      repeating-linear-gradient(
+        0deg,
+        rgba(231, 227, 216, 0.055) 0px,
+        rgba(231, 227, 216, 0.055) 1px,
+        transparent 1px,
+        transparent 64px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        rgba(231, 227, 216, 0.055) 0px,
+        rgba(231, 227, 216, 0.055) 1px,
+        transparent 1px,
+        transparent 64px
+      ),
+      linear-gradient(160deg, var(--hero-bg) 0%, var(--hero-bg-2) 100%);
+    color: var(--hero-text);
+    overflow: hidden;
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 900px 500px at 78% 8%, rgba(215, 154, 61, 0.14), transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    position: relative;
+    padding: 108px 32px 84px;
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+
+  .hero-eyebrow {
+    color: var(--accent-strong);
+    margin-bottom: 22px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.4rem, 5vw, 3.7rem);
+    line-height: 1.08;
+    max-width: 15ch;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-sub {
+    margin-top: 26px;
+    max-width: 56ch;
+    font-size: 1.1rem;
+    color: var(--hero-muted);
+  }
+
+  .hero-sub strong { color: var(--hero-text); font-weight: 600; }
+
+  .hero-ctas {
+    display: flex;
+    gap: 14px;
+    margin-top: 38px;
+    flex-wrap: wrap;
+  }
+
+  .stat-rail {
+    margin-top: 76px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid rgba(231, 227, 216, 0.18);
+    padding-top: 28px;
+    gap: 24px;
+  }
+
+  .stat dd {
+    margin: 6px 0 0;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--hero-text);
+  }
+  .stat dt {
+    margin: 0;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--hero-muted);
+  }
+
+  /* ---------- Section shell ---------- */
+
+  section { padding: 96px 0; }
+
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 32px;
+    margin-bottom: 56px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 28px;
+  }
+
+  .section-head .eyebrow { color: var(--accent); margin-bottom: 12px; }
+
+  .section-head h2 {
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
+  }
+
+  .section-head p {
+    max-width: 40ch;
+    color: var(--text-muted);
+    margin: 0;
+    font-size: 0.98rem;
+  }
+
+  /* ---------- Services (ledger) ---------- */
+
+  .ledger {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ledger-row {
+    display: grid;
+    grid-template-columns: 64px 1fr 1.3fr;
+    gap: 32px;
+    padding: 32px 0;
+    border-top: 1px solid var(--line);
+    align-items: baseline;
+  }
+  .ledger-row:last-child { border-bottom: 1px solid var(--line); }
+
+  .ledger-index {
+    font-family: Consolas, "SF Mono", monospace;
+    color: var(--accent);
+    font-size: 0.85rem;
+    padding-top: 3px;
+  }
+
+  .ledger-row h3 {
+    font-size: 1.3rem;
+  }
+
+  .ledger-tag {
+    display: inline-block;
+    margin-top: 10px;
+    font-family: Consolas, "SF Mono", monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .ledger-row p {
+    margin: 0;
+    color: var(--text-muted);
+    max-width: 52ch;
+  }
+
+  /* ---------- Packages ---------- */
+
+  .packages {
+    background: var(--bg-panel);
+  }
+
+  .package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .package {
+    position: relative;
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    padding: 36px 30px 30px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .package::before,
+  .package::after {
+    content: "";
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border: 1.5px solid var(--accent);
+    top: 14px;
+  }
+  .package::before { left: 14px; border-right: none; border-bottom: none; }
+  .package::after { right: 14px; border-left: none; border-bottom: none; }
+
+  .package.featured {
+    background: var(--hero-bg);
+    color: var(--hero-text);
+    border-color: rgba(215, 154, 61, 0.4);
+  }
+  .package.featured .package-desc,
+  .package.featured .package-min-label { color: var(--hero-muted); }
+  .package.featured .package-feat { border-top-color: rgba(231,227,216,0.14); }
+  .package.featured .package-feat::before { color: var(--accent-strong); }
+
+  .package-stage {
+    font-family: Consolas, "SF Mono", monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .package.featured .package-stage { color: var(--accent-strong); }
+
+  .package h3 {
+    font-size: 1.5rem;
+    margin-top: 10px;
+  }
+
+  .package-desc {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    margin-top: 10px;
+  }
+
+  .package-min {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+
+  .package-min-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+  }
+
+  .package-min-value {
+    font-family: Consolas, "SF Mono", monospace;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 4px;
+  }
+
+  .package-features {
+    list-style: none;
+    margin: 24px 0 0;
+    padding: 0;
+    flex: 1;
+  }
+
+  .package-feat {
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+    font-size: 0.9rem;
+    padding-left: 20px;
+    position: relative;
+  }
+  .package-feat:first-child { border-top: none; }
+  .package-feat::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+
+  .package .btn { margin-top: 28px; justify-content: center; }
+
+  /* ---------- Contact / footer ---------- */
+
+  .contact {
+    background: var(--hero-bg);
+    color: var(--hero-text);
+    padding: 96px 0 48px;
+  }
+
+  .contact-inner {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 48px;
+    padding-bottom: 56px;
+    border-bottom: 1px solid rgba(231, 227, 216, 0.14);
+  }
+
+  .contact h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); max-width: 16ch; }
+
+  .contact-lede {
+    margin-top: 18px;
+    color: var(--hero-muted);
+    max-width: 46ch;
+  }
+
+  .contact-ctas { display: flex; gap: 14px; margin-top: 30px; flex-wrap: wrap; }
+
+  .contact-card {
+    border: 1px solid rgba(231, 227, 216, 0.16);
+    padding: 28px;
+  }
+
+  .contact-card dt {
+    font-family: Consolas, "SF Mono", monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent-strong);
+  }
+  .contact-card dd {
+    margin: 4px 0 20px;
+    font-size: 1rem;
+  }
+  .contact-card dd:last-child { margin-bottom: 0; }
+
+  .fineprint {
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    color: var(--hero-muted);
+    font-size: 0.78rem;
+  }
+
+  .fineprint p { margin: 0; max-width: 60ch; }
+
+  /* ---------- Responsive ---------- */
+
+  @media (max-width: 860px) {
+    nav.links { display: none; }
+    .stat-rail { grid-template-columns: repeat(2, 1fr); row-gap: 32px; }
+    .ledger-row { grid-template-columns: 1fr; gap: 10px; }
+    .ledger-index { padding-top: 0; }
+    .package-grid { grid-template-columns: 1fr; }
+    .contact-inner { grid-template-columns: 1fr; }
+    .section-head { flex-direction: column; align-items: flex-start; }
+  }
+
+  /* ---------- Auth (plain, unstyled-for-now) ---------- */
+
+  #auth-widget {
+    background: #fff;
+    color: #111;
+    border-bottom: 1px solid #ccc;
+    padding: 16px 32px;
+  }
+
+  #auth-widget form {
+    display: inline-block;
+    margin: 0 16px 8px 0;
+  }
+
+  #auth-widget input {
+    margin-right: 6px;
+    padding: 4px;
+  }
+
+  #auth-widget .auth-error {
+    color: #b00020;
+    margin: 8px 0 0;
+  }
+
+  #auth-widget .auth-notice {
+    color: #333;
+    margin: 8px 0 0;
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <span class="brand-mark">Bell Realty Partners</span>
+      </div>
+      <nav class="links">
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary" href="#contact">Get My Cash Offer</a>
+    </div>
+  </header>
+
+  <div id="auth-widget">
+    <div id="auth-forms">
+      <form id="login-form">
+        <input type="email" id="login-email" placeholder="Email" autocomplete="email" required />
+        <input type="password" id="login-password" placeholder="Password" autocomplete="current-password" required />
+        <button type="submit">Log In</button>
+      </form>
+      <form id="signup-form">
+        <input type="email" id="signup-email" placeholder="Email" autocomplete="email" required />
+        <input type="password" id="signup-password" placeholder="Password" autocomplete="new-password" required minlength="6" />
+        <button type="submit">Sign Up</button>
+      </form>
+      <p id="auth-error" class="auth-error"></p>
+      <p id="auth-notice" class="auth-notice"></p>
+    </div>
+    <div id="user-info" style="display: none;">
+      <span>Welcome, <strong id="user-email"></strong>!</span>
+      <button id="logout-btn">Log Out</button>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow hero-eyebrow">Les Bell · Real Estate Investor · Dallas&ndash;Fort Worth, TX</p>
+      <h1>Turning distressed property into dependable returns.</h1>
+      <p class="hero-sub">
+        I buy, renovate, and hold residential real estate across DFW —
+        <strong>fair, as-is cash offers</strong> for homeowners who need a fast exit, and
+        <strong>disciplined equity partnerships</strong> for investors who want real property behind their returns.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contact">Get My Cash Offer</a>
+        <a class="btn btn-ghost" href="#packages">View Investment Packages</a>
+      </div>
+
+      <dl class="stat-rail">
+        <div class="stat">
+          <dt>Properties Acquired</dt>
+          <dd class="figures">132</dd>
+        </div>
+        <div class="stat">
+          <dt>Capital Deployed</dt>
+          <dd class="figures">$18.4M</dd>
+        </div>
+        <div class="stat">
+          <dt>Avg. Close Time</dt>
+          <dd class="figures">11 days</dd>
+        </div>
+        <div class="stat">
+          <dt>Portfolio Occupancy</dt>
+          <dd class="figures">97%</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">What I Do</p>
+          <h2>Services</h2>
+        </div>
+        <p>Four ways I work with sellers, buyers, and capital partners across the Metroplex.</p>
+      </div>
+
+      <div class="ledger">
+        <div class="ledger-row">
+          <span class="ledger-index figures">01</span>
+          <div>
+            <h3>Cash Home Purchases</h3>
+            <span class="ledger-tag">For Sellers</span>
+          </div>
+          <p>
+            Facing foreclosure, an inherited house, a difficult tenant, or repairs you can't take on?
+            I make fair, as-is cash offers with a closing date you choose — no showings,
+            no repair lists, no commissions.
+          </p>
+        </div>
+
+        <div class="ledger-row">
+          <span class="ledger-index figures">02</span>
+          <div>
+            <h3>Fix &amp; Flip Renovation</h3>
+            <span class="ledger-tag">For The Neighborhood</span>
+          </div>
+          <p>
+            Full-scope rehab management — permits, subcontractors, and the punch list —
+            turning distressed inventory back into move-in-ready homes for owner-occupants.
+          </p>
+        </div>
+
+        <div class="ledger-row">
+          <span class="ledger-index figures">03</span>
+          <div>
+            <h3>Buy &amp; Hold Rentals</h3>
+            <span class="ledger-tag">For The Portfolio</span>
+          </div>
+          <p>
+            Long-term single-family and small multifamily acquisitions, professionally managed
+            for monthly cash flow and long-run appreciation.
+          </p>
+        </div>
+
+        <div class="ledger-row">
+          <span class="ledger-index figures">04</span>
+          <div>
+            <h3>Capital Partnerships</h3>
+            <span class="ledger-tag">For Investors</span>
+          </div>
+          <p>
+            Structured equity and debt partnerships for accredited investors who want
+            passive real estate returns backed by property they can drive past.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages" class="packages">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Invest With Me</p>
+          <h2>Packages</h2>
+        </div>
+        <p>Three ways to co-invest, built the way I build a property: foundation first, then the framework, then the capstone.</p>
+      </div>
+
+      <div class="package-grid">
+        <div class="package">
+          <span class="package-stage">Stage One</span>
+          <h3>Foundation</h3>
+          <p class="package-desc">Co-invest in a single vetted acquisition — a flip or a rental — start to finish.</p>
+          <div class="package-min">
+            <p class="package-min-label">Minimum Commitment</p>
+            <p class="package-min-value figures">$25,000</p>
+          </div>
+          <ul class="package-features">
+            <li class="package-feat">One deal, chosen deal-by-deal</li>
+            <li class="package-feat">Quarterly reporting</li>
+            <li class="package-feat">Target return: 10&ndash;14% annualized</li>
+          </ul>
+          <a class="btn btn-outline" href="#contact">Ask About This Package</a>
+        </div>
+
+        <div class="package featured">
+          <span class="package-stage">Stage Two</span>
+          <h3>Framework</h3>
+          <p class="package-desc">Capital allocated across 3&ndash;5 active projects at once for built-in diversification.</p>
+          <div class="package-min">
+            <p class="package-min-label">Minimum Commitment</p>
+            <p class="package-min-value figures">$100,000</p>
+          </div>
+          <ul class="package-features">
+            <li class="package-feat">Diversified across active deals</li>
+            <li class="package-feat">Monthly reporting &amp; investor calls</li>
+            <li class="package-feat">Target return: 12&ndash;16% annualized</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Ask About This Package</a>
+        </div>
+
+        <div class="package">
+          <span class="package-stage">Stage Three</span>
+          <h3>Capstone</h3>
+          <p class="package-desc">A dedicated allocation strategy with priority access and a direct line to me.</p>
+          <div class="package-min">
+            <p class="package-min-label">Minimum Commitment</p>
+            <p class="package-min-value figures">$250,000</p>
+          </div>
+          <ul class="package-features">
+            <li class="package-feat">Priority access to new acquisitions</li>
+            <li class="package-feat">Custom reporting cadence + annual review</li>
+            <li class="package-feat">Target return: 14%+, preferred equity structure</li>
+          </ul>
+          <a class="btn btn-outline" href="#contact">Ask About This Package</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="contact-inner">
+        <div>
+          <p class="eyebrow" style="color: var(--accent-strong);">Let's Talk</p>
+          <h2>Sell a property, or put capital to work — either way, start here.</h2>
+          <p class="contact-lede">
+            Tell me about your property or your investment goals. I respond to every inquiry
+            within one business day.
+          </p>
+          <div class="contact-ctas">
+            <a class="btn btn-primary" href="mailto:les@bellrealtypartners.com">Get My Cash Offer</a>
+            <a class="btn btn-ghost" href="tel:+12145550142">Call (214) 555-0142</a>
+          </div>
+        </div>
+
+        <dl class="contact-card">
+          <dt>Email</dt>
+          <dd>les@bellrealtypartners.com</dd>
+          <dt>Phone</dt>
+          <dd>(214) 555-0142</dd>
+          <dt>Office</dt>
+          <dd>2200 Ross Avenue, Suite 400<br />Dallas, TX 75201</dd>
+          <dt>Hours</dt>
+          <dd>Mon&ndash;Fri, 8am&ndash;6pm CT</dd>
+        </dl>
+      </div>
+
+      <div class="fineprint">
+        <p>
+          Bell Realty Partners purchases property in its own name or through affiliated entities
+          and may resell, assign, or hold acquired property. Capital partnerships are private
+          placements offered only to accredited investors; targeted returns are not guaranteed
+          and past performance does not predict future results.
+        </p>
+        <p>&copy; 2026 Bell Realty Partners. All rights reserved.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script>
+    const supabaseClient = supabase.createClient(
+      'https://haiksnuhbavqfyamkiek.supabase.co',
+      'sb_publishable___fI4WFhP4dLeFeKh_c6Hw_pfiJQLfM'
+    );
+
+    const authForms = document.getElementById('auth-forms');
+    const userInfo = document.getElementById('user-info');
+    const userEmailEl = document.getElementById('user-email');
+    const authErrorEl = document.getElementById('auth-error');
+    const authNoticeEl = document.getElementById('auth-notice');
+    const loginForm = document.getElementById('login-form');
+    const signupForm = document.getElementById('signup-form');
+    const logoutBtn = document.getElementById('logout-btn');
+
+    function clearMessages() {
+      authErrorEl.textContent = '';
+      authNoticeEl.textContent = '';
+    }
+
+    function renderSession(session) {
+      if (session) {
+        authForms.style.display = 'none';
+        userInfo.style.display = 'block';
+        userEmailEl.textContent = session.user.email;
+      } else {
+        authForms.style.display = 'block';
+        userInfo.style.display = 'none';
+      }
+    }
+
+    supabaseClient.auth.getSession().then(({ data: { session } }) => {
+      renderSession(session);
+    });
+
+    supabaseClient.auth.onAuthStateChange((_event, session) => {
+      renderSession(session);
+    });
+
+    loginForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      clearMessages();
+      const email = document.getElementById('login-email').value;
+      const password = document.getElementById('login-password').value;
+      const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
+      if (error) {
+        authErrorEl.textContent = error.message;
+      } else {
+        loginForm.reset();
+      }
+    });
+
+    signupForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      clearMessages();
+      const email = document.getElementById('signup-email').value;
+      const password = document.getElementById('signup-password').value;
+      const { error } = await supabaseClient.auth.signUp({ email, password });
+      if (error) {
+        authErrorEl.textContent = error.message;
+      } else {
+        signupForm.reset();
+        authNoticeEl.textContent = 'Account created. Check your email to confirm before logging in.';
+      }
+    });
+
+    logoutBtn.addEventListener('click', async () => {
+      clearMessages();
+      await supabaseClient.auth.signOut();
+    });
+  </script>
+</body>
+</html>
